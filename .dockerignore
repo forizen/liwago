@@ -1,0 +1,13 @@
+# Context of the web image (repository root): it needs frontend/ and deploy/docker/ only.
+**/node_modules
+**/.env
+**/.env.*
+!frontend/.env.example
+frontend/dist
+frontend/ios
+backend
+docs
+testing
+data
+backups
+.git

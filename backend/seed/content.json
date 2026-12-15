@@ -1,0 +1,771 @@
+{
+  "_note": "Places: the team's 36 real points (seed/source/places.csv). Routes: seed/source/routes.csv + route_stops.csv. Mirage Hollow and the two businesses are still demo content; Liwa Dates Store (two branches) is a real partner. Rebuild: node seed/source/build_content.mjs",
+  "seasons": [
+    {
+      "code": "2026-27",
+      "name_en": "Liwa Winter Season 2026/27",
+      "starts_at": "2026-10-01T00:00:00+04:00",
+      "ends_at": "2027-05-01T00:00:00+04:00",
+      "festival_starts_at": "2026-12-15T00:00:00+04:00",
+      "festival_ends_at": "2027-01-04T00:00:00+04:00"
+    }
+  ],
+  "places": [
+    {
+      "slug": "tal-moreeb",
+      "name_en": "Tal Moreeb",
+      "category": "attraction",
+      "size": "large",
+      "lat": 22.975089,
+      "lng": 53.785431,
+      "rarity": "legendary",
+      "requires_4x4": true,
+      "status": "published",
+      "xp_reward": 2000
+    },
+    {
+      "slug": "qasr-al-sarab",
+      "name_en": "Qasr Al Sarab",
+      "category": "viewpoint",
+      "size": "small",
+      "lat": 22.901,
+      "lng": 54.3384,
+      "rarity": "rare",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "camel-farm-bateen-liwa",
+      "name_en": "Camel Farm Bateen Liwa",
+      "category": "activity",
+      "size": "small",
+      "lat": 22.9317831,
+      "lng": 53.4357668,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "emirates-national-auto-museum",
+      "name_en": "Emirates National Auto Museum",
+      "category": "attraction",
+      "size": "small",
+      "lat": 24.09889,
+      "lng": 54.42012,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "liwa-mezairaa",
+      "name_en": "Liwa Mezairaa",
+      "category": "attraction",
+      "size": "small",
+      "lat": 23.13231,
+      "lng": 53.79662,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "al-dhafra-fort",
+      "name_en": "Al Dhafra Fort",
+      "category": "heritage",
+      "size": "small",
+      "lat": 23.7339,
+      "lng": 53.9807,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "mezairaa-fort",
+      "name_en": "Mezairaa Fort",
+      "category": "heritage",
+      "size": "small",
+      "lat": 23.138945,
+      "lng": 53.780469,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "dhafeer-fort",
+      "name_en": "Dhafeer Fort",
+      "category": "heritage",
+      "size": "small",
+      "lat": 23.12676,
+      "lng": 53.754473,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "qutuf-fort",
+      "name_en": "Qutuf Fort",
+      "category": "heritage",
+      "size": "small",
+      "lat": 23.110808,
+      "lng": 53.730237,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "muqib-tower",
+      "name_en": "Muqib Tower",
+      "category": "heritage",
+      "size": "small",
+      "lat": 23.110784,
+      "lng": 53.690244,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "maria-al-gharbiyah-fort",
+      "name_en": "Maria Al Gharbiyah Fort",
+      "category": "heritage",
+      "size": "small",
+      "lat": 23.103799,
+      "lng": 53.583994,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "attab-al-meel-fort",
+      "name_en": "Attab Al Meel Fort",
+      "category": "heritage",
+      "size": "small",
+      "lat": 23.141263,
+      "lng": 53.896718,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "al-jabbana-fort",
+      "name_en": "Al Jabbana Fort",
+      "category": "heritage",
+      "size": "small",
+      "lat": 23.062547,
+      "lng": 54.071382,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "umm-hosn-fort",
+      "name_en": "Umm Hosn Fort",
+      "category": "heritage",
+      "size": "small",
+      "lat": 23.007551,
+      "lng": 53.423909,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "al-hayla-tower",
+      "name_en": "Al Hayla Tower",
+      "category": "heritage",
+      "size": "small",
+      "lat": 23.109989,
+      "lng": 53.615367,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "khannour-fort",
+      "name_en": "Khannour Fort",
+      "category": "heritage",
+      "size": "small",
+      "lat": 23.116,
+      "lng": 53.593,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "delma-museum",
+      "name_en": "Delma Museum",
+      "category": "heritage",
+      "size": "small",
+      "lat": 24.482248,
+      "lng": 52.3045538,
+      "rarity": "rare",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "al-mirfa-beach",
+      "name_en": "Al Mirfa Beach",
+      "category": "attraction",
+      "size": "large",
+      "lat": 24.1015644,
+      "lng": 53.4839096,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "al-mughira-beach",
+      "name_en": "Al Mughira Beach",
+      "category": "attraction",
+      "size": "large",
+      "lat": 24.095706,
+      "lng": 53.512721,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "danat-jebel-dhanna-beach",
+      "name_en": "Danat Jebel Dhanna Beach",
+      "category": "attraction",
+      "size": "large",
+      "lat": 24.1646471,
+      "lng": 52.6422391,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "sir-bani-yas-cruise-beach",
+      "name_en": "Sir Bani Yas Cruise Beach",
+      "category": "attraction",
+      "size": "large",
+      "lat": 24.2912945,
+      "lng": 52.6387193,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "mamsha-al-mugheirah",
+      "name_en": "Mamsha Al Mugheirah",
+      "category": "attraction",
+      "size": "large",
+      "lat": 24.0888195,
+      "lng": 53.5259895,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "mirfa-walkway",
+      "name_en": "Mirfa Walkway",
+      "category": "attraction",
+      "size": "large",
+      "lat": 24.0976643,
+      "lng": 53.4878308,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "mirfa-public-garden",
+      "name_en": "Mirfa Public Garden",
+      "category": "attraction",
+      "size": "large",
+      "lat": 24.0904242,
+      "lng": 53.4789907,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "arabian-wildlife-park-sir-bani-yas",
+      "name_en": "Arabian Wildlife Park Sir Bani Yas",
+      "category": "attraction",
+      "size": "large",
+      "lat": 24.333,
+      "lng": 52.6,
+      "rarity": "rare",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "sir-bani-yas-ferry-jetty",
+      "name_en": "Sir Bani Yas Ferry Jetty",
+      "category": "attraction",
+      "size": "small",
+      "lat": 24.36594,
+      "lng": 52.5946,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "church-and-monastery-sir-bani-yas",
+      "name_en": "Church and Monastery Sir Bani Yas",
+      "category": "heritage",
+      "size": "small",
+      "lat": 24.323533,
+      "lng": 52.636793,
+      "rarity": "rare",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "liwa-sign",
+      "name_en": "LIWA Sign",
+      "category": "attraction",
+      "size": "small",
+      "lat": 23.126355,
+      "lng": 53.74905,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published",
+      "xp_reward": 1500
+    },
+    {
+      "slug": "liwa-village",
+      "name_en": "Liwa Village",
+      "category": "activity",
+      "size": "small",
+      "lat": 22.9726516,
+      "lng": 53.7679233,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published",
+      "xp_reward": 1500
+    },
+    {
+      "slug": "al-sila-community-harbour",
+      "name_en": "Al Sila Community Harbour",
+      "category": "attraction",
+      "size": "small",
+      "lat": 24.0697,
+      "lng": 51.783861,
+      "rarity": "rare",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "al-sila-wild-beach",
+      "name_en": "Al Sila Wild Beach",
+      "category": "attraction",
+      "size": "large",
+      "lat": 24.0517,
+      "lng": 51.7813,
+      "rarity": "rare",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "al-dhannah-heritage-village",
+      "name_en": "Al Dhannah Heritage Village",
+      "category": "heritage",
+      "size": "small",
+      "lat": 24.07656,
+      "lng": 52.6543,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "al-dhannah-traditional-souq",
+      "name_en": "Al Dhannah Traditional Souq",
+      "category": "shop",
+      "size": "small",
+      "lat": 24.077781,
+      "lng": 52.654867,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "zayed-al-khair-park",
+      "name_en": "Zayed Al Khair Park",
+      "category": "attraction",
+      "size": "large",
+      "lat": 23.8259,
+      "lng": 52.821,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "al-dhafra-oasis",
+      "name_en": "Al Dhafra Oasis",
+      "category": "attraction",
+      "size": "large",
+      "lat": 23.60944,
+      "lng": 53.7183,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "al-muhannadi-mosque",
+      "name_en": "Al Muhannadi Mosque",
+      "category": "heritage",
+      "size": "small",
+      "lat": 24.4814,
+      "lng": 52.3055,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published"
+    },
+    {
+      "slug": "mirage-hollow",
+      "name_en": "Mirage Hollow",
+      "category": "viewpoint",
+      "size": "large",
+      "lat": 23.05,
+      "lng": 53.9,
+      "rarity": "legendary",
+      "requires_4x4": true,
+      "hide_photos_until_visit": true,
+      "cover_image_url": "https://example.com/mirage.jpg",
+      "description_en": "Photos unlock after your first visit.",
+      "qr_code": "MIRAGE-2026",
+      "status": "published"
+    },
+    {
+      "slug": "oasis-date-cafe",
+      "name_en": "Oasis Date Cafe",
+      "category": "cafe",
+      "lat": 23.125,
+      "lng": 53.78,
+      "rarity": "common",
+      "price_level": 2,
+      "description_en": "Local coffee, dates and luqaimat.",
+      "status": "published",
+      "business": {
+        "trn": "100123456700003",
+        "receipt_names": [
+          "Oasis Date Cafe",
+          "Oasis Date Café LLC"
+        ],
+        "phone": "+971500000001",
+        "whatsapp": "+971500000001",
+        "discount_tiers": [
+          {
+            "min_xp": 4000,
+            "percent": 5,
+            "title_en": "5% for Level 3+"
+          },
+          {
+            "min_xp": 15000,
+            "percent": 10,
+            "title_en": "10% for Level 5+"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sadu-weaving-workshop",
+      "name_en": "Sadu Weaving Workshop",
+      "category": "workshop",
+      "lat": 23.14,
+      "lng": 53.8,
+      "rarity": "rare",
+      "price_level": 2,
+      "description_en": "Learn traditional Al Sadu weaving from local artisans.",
+      "status": "published",
+      "business": {
+        "trn": "100987654300003",
+        "receipt_names": [
+          "Sadu Weaving Workshop",
+          "Al Sadu Workshop"
+        ],
+        "phone": "+971500000002",
+        "discount_tiers": [
+          {
+            "min_xp": 8000,
+            "percent": 10,
+            "title_en": "10% for Level 4+"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "liwa-dates-store-madinat-zayed",
+      "name_en": "Liwa Dates, Madinat Zayed",
+      "name_ar": "تمور ليوا، مدينة زايد",
+      "category": "shop",
+      "size": "small",
+      "lat": 23.6318125,
+      "lng": 53.7119375,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published",
+      "description_en": "Liwa dates from a local date packing and trading company. A LiwaGo partner: show your level at the till for a discount.",
+      "business": {
+        "receipt_names": [
+          "Liwa Dates Store",
+          "Liwa Dates for Dates Packing and Trading",
+          "متجر تمور ليوا"
+        ],
+        "phone": "+971503802601",
+        "label_color": "saffron",
+        "discount_tiers": [
+          {
+            "min_xp": 4000,
+            "percent": 15,
+            "title_en": "15% for Level 3+"
+          },
+          {
+            "min_xp": 15000,
+            "percent": 20,
+            "title_en": "20% for Level 5+"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "liwa-dates-store-liwa",
+      "name_en": "Liwa Dates, Liwa",
+      "name_ar": "تمور ليوا، ليوا",
+      "category": "shop",
+      "size": "small",
+      "lat": 23.1366813,
+      "lng": 53.7988381,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published",
+      "description_en": "The Liwa branch of Liwa Dates Store. A LiwaGo partner: show your level at the till for a discount.",
+      "business": {
+        "receipt_names": [],
+        "label_color": "saffron",
+        "discount_tiers": [
+          {
+            "min_xp": 4000,
+            "percent": 15,
+            "title_en": "15% for Level 3+"
+          },
+          {
+            "min_xp": 15000,
+            "percent": 20,
+            "title_en": "20% for Level 5+"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "alartaa-resort",
+      "name_en": "Alartaa Resort",
+      "name_ar": "منتجع الأرطى",
+      "category": "restaurant",
+      "size": "small",
+      "lat": 23.1282924,
+      "lng": 53.681424,
+      "rarity": "common",
+      "requires_4x4": false,
+      "status": "published",
+      "description_en": "A resort in Liwa with an Arabic restaurant and café open to visitors. A LiwaGo partner.",
+      "business": {
+        "receipt_names": [
+          "Alartaa Resort",
+          "منتجع الأرطى",
+          "Alartaa Restaurant and Cafe",
+          "مطعم وكافيه الآرطى"
+        ],
+        "phone": "+971501351118",
+        "label_color": "saffron",
+        "discount_tiers": []
+      }
+    }
+  ],
+  "routes": [
+    {
+      "title_en": "Gateway to Liwa",
+      "difficulty": "easy",
+      "estimated_duration_min": 420,
+      "requires_4x4": false,
+      "is_official": true,
+      "stops": [
+        "emirates-national-auto-museum",
+        "al-dhafra-fort",
+        "liwa-mezairaa",
+        "liwa-sign",
+        "tal-moreeb"
+      ]
+    },
+    {
+      "title_en": "Liwa Fort Trail",
+      "difficulty": "easy",
+      "estimated_duration_min": 210,
+      "requires_4x4": false,
+      "is_official": true,
+      "stops": [
+        "mezairaa-fort",
+        "dhafeer-fort",
+        "liwa-sign",
+        "qutuf-fort",
+        "muqib-tower",
+        "maria-al-gharbiyah-fort"
+      ]
+    },
+    {
+      "title_en": "Mirfa Nature Trail",
+      "difficulty": "easy",
+      "estimated_duration_min": 240,
+      "requires_4x4": false,
+      "is_official": true,
+      "stops": [
+        "mamsha-al-mugheirah",
+        "mirfa-public-garden",
+        "mirfa-walkway",
+        "al-mirfa-beach"
+      ]
+    },
+    {
+      "title_en": "Desert to Sea",
+      "difficulty": "easy",
+      "estimated_duration_min": 450,
+      "requires_4x4": false,
+      "is_official": true,
+      "stops": [
+        "al-dhafra-fort",
+        "mamsha-al-mugheirah",
+        "al-mirfa-beach",
+        "al-dhannah-heritage-village",
+        "al-dhannah-traditional-souq"
+      ]
+    },
+    {
+      "title_en": "Eastern Liwa Discovery",
+      "difficulty": "easy",
+      "estimated_duration_min": 240,
+      "requires_4x4": false,
+      "is_official": true,
+      "stops": [
+        "liwa-mezairaa",
+        "attab-al-meel-fort",
+        "al-jabbana-fort",
+        "qasr-al-sarab"
+      ]
+    }
+  ],
+  "challenges": [
+    {
+      "code": "first-steps",
+      "title_en": "First Steps",
+      "xp_reward": 500,
+      "description_en": "Visit any 2 places.",
+      "requirements": [
+        {
+          "kind": "visit_places",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "code": "dune-hunter",
+      "title_en": "Dune Hunter",
+      "xp_reward": 2000,
+      "description_en": "Visit 2 legendary places.",
+      "requirements": [
+        {
+          "kind": "visit_places",
+          "count": 2,
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "code": "oasis-loop",
+      "title_en": "Liwa Fort Trail",
+      "xp_reward": 1500,
+      "description_en": "Visit every stop of the Liwa Fort Trail.",
+      "requirements": [
+        {
+          "kind": "visit_places",
+          "count": 6,
+          "route": "Liwa Fort Trail"
+        }
+      ]
+    },
+    {
+      "code": "local-supporter",
+      "title_en": "Local Supporter",
+      "xp_reward": 1500,
+      "description_en": "Buy something at 2 different local businesses.",
+      "requirements": [
+        {
+          "kind": "purchase_distinct_businesses",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "code": "come-back",
+      "title_en": "Come Back to Liwa",
+      "xp_reward": 3000,
+      "description_en": "Buy at a local business after the festival.",
+      "requirements": [
+        {
+          "kind": "return_purchases",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "code": "sticker-explorer",
+      "kind": "sticker",
+      "title_en": "Liwa Explorer Sticker",
+      "rarity": "common",
+      "min_xp": 1500,
+      "status": "active"
+    },
+    {
+      "code": "sticker-dune-hunter",
+      "kind": "sticker",
+      "title_en": "Dune Hunter Sticker (numbered)",
+      "rarity": "legendary",
+      "unlock_challenge": "dune-hunter",
+      "total_supply": 100,
+      "is_numbered": true,
+      "status": "active"
+    },
+    {
+      "code": "badge-supporter",
+      "kind": "digital",
+      "title_en": "Local Supporter Badge",
+      "unlock_challenge": "local-supporter",
+      "status": "active"
+    },
+    {
+      "code": "return-coupon-cafe",
+      "kind": "coupon",
+      "title_en": "Return Coupon: free coffee at Oasis Date Cafe",
+      "business": "oasis-date-cafe",
+      "min_xp": 4000,
+      "total_supply": 500,
+      "redeemable_from": "2027-01-04T00:00:00+04:00",
+      "redeemable_until": "2027-05-01T00:00:00+04:00",
+      "status": "active"
+    },
+    {
+      "code": "summer-dates-box",
+      "kind": "coupon",
+      "title_en": "Box of Liwa dates, picked up in summer",
+      "description_en": "Reach level 3 to claim it. Pick up the box at Oasis Date Cafe during the date harvest, June to August.",
+      "rarity": "rare",
+      "business": "oasis-date-cafe",
+      "min_xp": 4000,
+      "total_supply": 300,
+      "redeemable_from": "2027-06-01T00:00:00+04:00",
+      "redeemable_until": "2027-09-01T00:00:00+04:00",
+      "status": "active"
+    }
+  ],
+  "users": [
+    {
+      "dev_token": "dev:alice",
+      "display_name": "Alice"
+    },
+    {
+      "dev_token": "dev:moderator",
+      "display_name": "Mona (admin)",
+      "admin": true
+    }
+  ]
+}

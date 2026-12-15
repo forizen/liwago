@@ -1,0 +1,140 @@
+{
+  "summaryTitle": "In short",
+  "demo": "LiwaGo is a demo made for the Tatweer hackathon. It is not a finished commercial service yet, and the test server may be reset. This document describes how the app works today.",
+  "privacy": {
+    "title": "Privacy Policy",
+    "version": "Version 2026-12-07",
+    "updated": "Last updated: [EFFECTIVE DATE]",
+    "summary": [
+      "We save your GPS position only when you check in, to confirm the visit. We do not track you in the background.",
+      "Receipt photos are read by an AI service (OpenAI). We delete the photos after 14 days.",
+      "Other players see your name, avatar, comments and routes. Friends also see your level and stamps.",
+      "We do not sell your data and we do not show ads.",
+      "You can delete your account at any time in Settings."
+    ],
+    "sections": [
+      {
+        "id": "who",
+        "title": "Who we are",
+        "text": "LiwaGo is run by [OPERATOR NAME], [OPERATOR ADDRESS] (“we”, “us”). We decide how your personal data is used, so we are its controller under UAE Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data.\nQuestions about your data: [forizenfm@gmail.com](mailto:forizenfm@gmail.com)."
+      },
+      {
+        "id": "collect",
+        "title": "What we collect",
+        "text": "**Your account.** As a guest you get an account automatically: a random ID and a name like Explorer-1A2B, which you can change. If you sign in with Google, our sign-in provider (Supabase) receives your email address, name, profile picture link and Google account ID from Google and keeps them so that you can sign in. Our game database stores your account ID, not your email.\n**Check-ins.** When you tap “I’m here”, the app sends us your GPS position (latitude and longitude), how accurate it is, the time of the visit and the place. We save them with the distance to the place and the result of our checks. We ask for your consent before your first check-in. The “my location” button on the map uses your position only on your phone and does not send it to us.\n**Receipts.** When you upload a receipt, we receive the photo. Before we store it or send it anywhere, we remove hidden data such as the GPS location and the phone model. From the photo we read the shop’s name and tax registration number (TRN), the receipt number, the date and time, the total and the items. We also keep a fingerprint of the photo, so that the same receipt can’t be counted twice.\n**Your progress.** XP, levels, stamps, challenges, rewards and coupons. When a cashier uses your coupon or gives you a level discount, we record the business, the time, the discount and the bill amount if the cashier enters it.\n**What you share.** Your name and avatar, comments and votes on comments, routes you create, stars you give and reports you send.\n**Friends.** Your friend code, friend requests and friends list.\n**Business and staff accounts.** If you manage a business or work at its till: which business you belong to, your role and the changes you make in the business cabinet. We also keep the business’s details, such as its name, TRN, phone, WhatsApp number and opening hours.\n**Technical data.** Your IP address, browser type, and the time and address of each request. We use them to keep the service secure and to stop abuse.\n**On your phone.** The app keeps your sign-in session, language, theme, sound and vibration settings, whether you have seen the intro and the announcements, and check-ins waiting for a connection (with their position) in your browser’s storage. Its offline files contain the app itself and its translations, not your personal data. We do not use advertising or analytics cookies."
+      },
+      {
+        "id": "why",
+        "title": "Why we use it",
+        "text": "• To run the game: your account, stamps, XP, levels, rewards and coupons. We need this to provide the service you asked for.\n• To confirm visits and stop cheating: we check the distance to the place, the GPS accuracy, the travel speed between check-ins and check-ins placed exactly on a map pin. We do this with the consent you give before your first check-in.\n• To read receipts, give XP for purchases and show partner businesses statistics without names, for example how many guests came through LiwaGo.\n• To show your name, comments and routes to other players, and to moderate them.\n• To keep the service safe: limits on requests, logs, bans and a record of moderator and business actions.\n• To answer your questions and to comply with the law.\nSome decisions are automatic. For example, a check-in too far from the place or a receipt the AI can’t read is not accepted. You can ask for a person to review such a decision.\nWe do not sell your personal data, use it for advertising or send you marketing messages."
+      },
+      {
+        "id": "shared",
+        "title": "Who can see it",
+        "text": "**Other players** see your name, avatar, comments (with a mark if you have visited that place), the routes you publish and the number of stars places and routes get.\n**Your friends** also see your level, XP, stamps and the number of places you have visited, but not the dates of your visits.\n**Businesses** see your name, level, discounts and available coupons when a cashier scans your personal QR code. Their statistics show totals, not who you are.\n**Our team** sees check-ins, receipt photos and reports when reviewing them, and photos before they are published.\n**Service providers** that work for us:\n• Supabase: sign-in and accounts (Ireland, EU).\n• Google: sign-in, only if you choose to sign in with Google.\n• OpenAI: reads receipt photos (United States). We ask it not to store the result.\n• OVHcloud: our server ([SERVER COUNTRY]).\n• Cloudflare: delivers the app securely and checks that a new guest account is not created by a bot (Turnstile). It handles your IP address and browser details and may set a strictly necessary security cookie.\n• OpenFreeMap and Amazon Web Services: map and terrain tiles. Your phone downloads them directly, so they receive your IP address and the part of the map you view.\n• Google Maps: only when you tap Directions; it opens with the destination.\n**Authorities**, when the law requires it."
+      },
+      {
+        "id": "transfers",
+        "title": "Data outside the UAE",
+        "text": "Our server and some providers are outside the UAE, so your data is sent to and stored in other countries, including Ireland (EU) and the United States. We transfer it only as UAE law allows, for example when it is needed to provide the service you asked for or with your express consent."
+      },
+      {
+        "id": "retention",
+        "title": "How long we keep it",
+        "text": "• Your account, progress, check-ins and what you publish: until you delete your account.\n• Receipt photos: 14 days. Photos added to check-ins: 30 days.\n• Details read from receipts: while LiwaGo runs. We use them to make sure a receipt is counted only once, to check rewards and for partner statistics. After you delete your account, they stay without any link to you.\n• Notifications: 90 days. Records of receipt uploads, used for daily limits: 7 days.\n• App logs: 7 days. Web server logs: up to 14 days.\n• Record of moderator and business actions and of account merges, with IP addresses: 1 year.\n• Backups: 30 days.\n• After you delete your account, we keep only its ID and the date, so that an old sign-in can’t bring it back."
+      },
+      {
+        "id": "rights",
+        "title": "Your rights",
+        "text": "Under UAE law you can ask us to:\n• tell you what data we hold about you, why, and who receives it;\n• give you a copy of your data in a machine-readable format;\n• correct or delete your data;\n• restrict or stop its use;\n• have a person review an automatic decision, such as a rejected receipt or check-in;\n• withdraw your consent at any time. This does not affect what we did before, but without consent you can’t check in.\nYou can change your name and delete your account in [Settings](/settings). Deleting the account removes your profile, check-ins, XP, stars, friends, notifications and photos, erases the text of your comments and hides your routes. Receipt details and used coupons stay without any link to you.\nFor anything else, write to [forizenfm@gmail.com](mailto:forizenfm@gmail.com). We aim to reply within 30 days. If you are not satisfied with our answer, you can complain to the UAE data protection authority."
+      },
+      {
+        "id": "age",
+        "title": "Age",
+        "text": "You must be 14 or older to check in, and we ask you to confirm this. If you are under 18, use LiwaGo only with your parent’s or guardian’s permission. If we learn that someone under 14 has used LiwaGo, we will delete their data."
+      },
+      {
+        "id": "security",
+        "title": "Security",
+        "text": "We use encrypted connections (HTTPS). Receipt and check-in photos are kept in a private folder that only our moderators can open. The admin panel needs two-factor sign-in, and your personal QR code is valid for 2 minutes only. No system is perfectly secure. If a breach puts your data at risk, we will tell you and the authorities as the law requires."
+      },
+      {
+        "id": "changes",
+        "title": "Changes to this policy",
+        "text": "When we change this policy, we give it a new version. The app shows you the new version and asks you to accept it before your next check-in."
+      },
+      {
+        "id": "contact",
+        "title": "Contact",
+        "text": "[OPERATOR NAME], [OPERATOR ADDRESS]. Email: [forizenfm@gmail.com](mailto:forizenfm@gmail.com)."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "updated": "Last updated: [EFFECTIVE DATE]",
+    "summary": [
+      "LiwaGo is a free demo. Features may change or break, and progress may be reset.",
+      "Play fair: real visits, your own receipts, one account per person.",
+      "Coupons are for players signed in with Google: one per person, no cash value.",
+      "The desert can be dangerous. You are responsible for your safety; LiwaGo is only a guide."
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "title": "About LiwaGo",
+        "text": "These terms are an agreement between you and [OPERATOR NAME] (“we”, “us”) about using LiwaGo. By using the app you accept them. Our [Privacy Policy](/privacy) explains how we use your data.\nLiwaGo is free. Features may change or stop, and resetting the test server deletes progress."
+      },
+      {
+        "id": "who",
+        "title": "Who can use it",
+        "text": "You must be 14 or older to check in. If you are under 18, use LiwaGo only with your parent’s or guardian’s permission. One person, one account. Keep your phone and your Google account secure: you are responsible for what happens in your account."
+      },
+      {
+        "id": "fair",
+        "title": "Play fair",
+        "text": "Do not:\n• fake your location or use apps that change your GPS position;\n• upload receipts that are edited, made up or not from your own purchase;\n• create several accounts to collect more XP, rewards or coupons;\n• use bots or scripts, or try to break or overload LiwaGo.\nCheck-ins and receipts are checked automatically, and some are reviewed by a person. If we find cheating, we can reject check-ins and receipts, remove XP, stamps and rewards, cancel coupons, and suspend or ban the account."
+      },
+      {
+        "id": "coupons",
+        "title": "Rewards and coupons",
+        "text": "• Coupons and physical rewards are only for players signed in with Google, so that each real person gets one.\n• Each coupon shows its conditions in the app: what you get, where and when. Coupons are limited and available while stocks last.\n• Coupons are personal. You can’t sell them, give them to someone else or exchange them for cash.\n• To use one, show your personal QR code at the business. The code changes every 2 minutes, so screenshots stop working.\n• The business provides the goods or service and is responsible for them. We are not a party to your purchase.\n• Level discounts are set by each business and may change.\n• We can cancel rewards given by mistake or obtained by cheating.\n• XP and levels start again every year on 1 September. Your stamps and the rewards you have received stay."
+      },
+      {
+        "id": "content",
+        "title": "What you post",
+        "text": "Your name, avatar, comments, routes, stars and reports remain yours. You allow us, free of charge, to store and show them in LiwaGo and to adapt their format (for example, to resize an avatar) for as long as they are in the app.\nPost only what is true, respectful and allowed by UAE law. Do not post:\n• other people’s personal data, or photos of people without their permission;\n• ads, links, phone numbers or other contacts;\n• insults, hate, or anything that offends religion, public morals or the UAE;\n• false or dangerous advice, for example about routes and safety.\nComments are filtered automatically. Anyone can report content with the report button. We can hide or remove content and limit or close accounts."
+      },
+      {
+        "id": "safety",
+        "title": "Safety in the desert",
+        "text": "Liwa is a real desert. Heat, soft sand, dunes and long distances without fuel or phone signal can be dangerous.\n• Routes, distances, travel times, 4x4 marks, opening hours and safety notes in LiwaGo are general guidance. They may be wrong or out of date, and conditions change.\n• You decide whether, when and how to go. Follow UAE traffic law, closures and signs, and do not enter private, protected or military areas.\n• Drive off-road only in a suitable 4x4 and with experience, never alone, and preferably with a licensed guide. Tell someone your plan, and carry water, fuel, a charged phone and recovery gear. Avoid the midday heat.\n• Do not use the app while driving.\n• You never need to go anywhere unsafe to check in.\nIn an emergency, call 999 (police), 998 (ambulance) or 997 (fire)."
+      },
+      {
+        "id": "others",
+        "title": "Maps, photos and other services",
+        "text": "Map data © OpenStreetMap contributors. Place photos belong to their authors and are shown with their credits and licences. Directions open in Google Maps, which has its own terms. Information about businesses, their prices and offers comes from the businesses."
+      },
+      {
+        "id": "brands",
+        "title": "Names and brands",
+        "text": "LiwaGo is an independent project. It is not run, endorsed or sponsored by the organisers of the Liwa festivals or by any government body, unless we say so. Names and logos of businesses and events belong to their owners."
+      },
+      {
+        "id": "liability",
+        "title": "Our responsibility",
+        "text": "LiwaGo is provided as it is, without a promise that it will always work or be accurate. As far as UAE law allows, we are not responsible for indirect losses, for information provided by businesses or other users, or for what happens on trips you decide to make. Nothing in these terms limits responsibility that UAE law does not allow to be limited."
+      },
+      {
+        "id": "changes",
+        "title": "Changes and ending",
+        "text": "We may change these terms, and the app will show the new version. You can stop using LiwaGo and delete your account at any time in [Settings](/settings). We may suspend or close accounts that break these terms."
+      },
+      {
+        "id": "law",
+        "title": "Law and contact",
+        "text": "These terms are governed by the laws of the United Arab Emirates. Disputes go to the courts of [COURTS], unless the law says otherwise. Questions: [forizenfm@gmail.com](mailto:forizenfm@gmail.com)."
+      }
+    ]
+  }
+}

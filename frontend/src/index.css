@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/glass.css";
+
+@custom-variant rtl (&:where([dir="rtl"], [dir="rtl"] *));
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+/* Onboarding film only: the wide (landscape) cut of the film, and that cut on a short screen (a phone on its side). */
+@custom-variant wide (&:where([data-frame="wide"] *));
+@custom-variant short {
+  @media (max-height: 34rem) {
+    &:where([data-frame="wide"] *) {
+      @slot;
+    }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-chalk font-sans text-basalt antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-signal;
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+/* Stagger: set --i on the element, the delay grows a little less with each step. */
+@utility stagger {
+  animation-delay: calc(min(var(--i, 0), 12) * 45ms + var(--stagger-base, 0ms));
+}
+
+@utility drawable {
+  stroke-dasharray: 1;
+}
+
+/* Reduced motion: keep the fade, drop the movement. */
+@media (prefers-reduced-motion: reduce) {
+  .animate-page,
+  .animate-rise,
+  .animate-drop {
+    animation-name: fade-in;
+    animation-duration: 200ms;
+  }
+  .animate-draw {
+    animation: none;
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+}
+
+/* Dark theme: olive is a surface colour; as text on a dark background it needs the lighter ink. */
+html[data-theme="dark"] .text-olive:not(.theme-light *) {
+  color: var(--color-ink-1);
+}

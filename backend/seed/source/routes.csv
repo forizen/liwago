@@ -1,0 +1,6 @@
+id,name,category,distance_km,driving_min,duration_min,difficulty,requires_4x4,family
+1,Gateway to Liwa,discovery,235,157,420,easy,no,yes
+2,Liwa Fort Trail,heritage,32,40,210,easy,no,yes
+3,Mirfa Nature Trail,nature,9,13,240,easy,no,yes
+4,Desert to Sea,roadtrip,209,152,450,easy,no,yes
+5,Eastern Liwa Discovery,discovery,88,69,240,easy,no,yes

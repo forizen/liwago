@@ -1,0 +1,81 @@
+# LiwaGo in Docker: Postgres + backend (FastAPI) + web (nginx with the built app). Real sign-in only
+# (Supabase + Google). Setup, moving the test server's content over and updates: docs/docker.md.
+#
+#   cp deploy/docker/env.template .env                          # compose settings, public build values
+#   cp deploy/docker/backend.env.template deploy/docker/backend.env   # backend secrets
+#   docker compose up -d --build
+#
+# Both files stay on the server (they are in .gitignore): never commit them or send them in a chat.
+
+name: liwago
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: liwago
+      POSTGRES_USER: liwago
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      TZ: Asia/Dubai
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks: [liwago]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U liwago -d liwago"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build: ./backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file: deploy/docker/backend.env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://liwago:${POSTGRES_PASSWORD}@db:5432/liwago
+      # Only the web container (nginx) talks to the API; it passes the visitor's IP in X-Forwarded-For.
+      TRUSTED_PROXY_HOPS: "1"
+      TRUSTED_PROXY_NETWORKS: '["172.30.0.0/24"]'
+    volumes:
+      # Photos (place photos, and the private receipt / check-in photos) and logs survive a new image.
+      # On the current test server point MEDIA_DIR at /srv/liwago/backend/media to keep its photos.
+      - ${MEDIA_DIR:-./data/media}:/data/media
+      - ${LOGS_DIR:-./data/logs}:/data/logs
+    networks: [liwago]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8100/api/v1/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  web:
+    build:
+      context: .
+      dockerfile: deploy/docker/web.Dockerfile
+      args:
+        VITE_SUPABASE_URL: ${VITE_SUPABASE_URL:?set VITE_SUPABASE_URL in .env}
+        VITE_SUPABASE_ANON_KEY: ${VITE_SUPABASE_ANON_KEY:?set VITE_SUPABASE_ANON_KEY in .env}
+        VITE_TURNSTILE_SITE_KEY: ${VITE_TURNSTILE_SITE_KEY:-}
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    # The host's loopback only: cloudflared on the host is the way in (ingress → http://127.0.0.1:<WEB_PORT>).
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8080}:80"
+    networks: [liwago]
+
+volumes:
+  pgdata:
+
+networks:
+  liwago:
+    ipam:
+      config:
+        # Fixed, so nginx and the backend know which addresses are their own proxies.
+        - subnet: 172.30.0.0/24
+          gateway: 172.30.0.1

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#fafaf7" />
+    <script>
+      // A deployed site opened over http (a typed address without https://) moves to https: location,
+      // installing and the service worker need it. Local addresses stay on http for development.
+      (function () {
+        var host = location.hostname
+        var local = host === 'localhost' || host === '[::1]' || /^\d+\.\d+\.\d+\.\d+$/.test(host) || /\.(local|localhost|test)$/.test(host)
+        if (location.protocol === 'http:' && !local) location.replace('https://' + location.host + location.pathname + location.search + location.hash)
+      })()
+    </script>
+    <script>
+      // Theme before first paint (no light flash in dark mode). Kept in sync by src/lib/theme.ts.
+      (function () {
+        var saved = localStorage.getItem('theme')
+        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', dark ? '#121513' : '#fafaf7')
+      })()
+    </script>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="icon" type="image/png" href="/pwa-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <title>LiwaGo</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

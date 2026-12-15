@@ -1,0 +1,15 @@
+.venv
+__pycache__
+.pytest_cache
+.env
+.env.*
+*.db
+*.db-*
+*.db.*
+logs
+backups
+media/receipts
+media/checkins
+media/avatars
+tests
+samples

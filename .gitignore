@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.claude/
+build/
+
+# Internal work kept out of the repository
+video/
+docs/video/
+
+# Docker setup (docs/docker.md): secrets, photos, logs and database dumps stay on the server
+deploy/docker/backend.env
+data/
+backups/

@@ -1,0 +1,84 @@
+{
+  "_note": "Демо-контент. Координаты приблизительные — уточнить на карте перед демо. Бизнесы вымышленные.",
+  "seasons": [
+    {
+      "code": "2026-27",
+      "name_en": "Liwa Winter Season 2026/27",
+      "starts_at": "2026-10-01T00:00:00+04:00",
+      "ends_at": "2027-05-01T00:00:00+04:00",
+      "festival_starts_at": "2026-12-15T00:00:00+04:00",
+      "festival_ends_at": "2027-01-04T00:00:00+04:00"
+    }
+  ],
+  "places": [
+    {"slug": "moreeb-dune", "name_en": "Moreeb Dune", "name_ar": "تل مرعب", "category": "viewpoint", "size": "large",
+     "lat": 22.9845, "lng": 53.7860, "rarity": "legendary", "requires_4x4": true,
+     "description_en": "One of the tallest dunes in the world and home of the Liwa festival hill climb.",
+     "safety_note_en": "Soft sand. 4x4 with deflated tyres only. Carry water.",
+     "qr_code": "MOREEB-2026", "status": "published"},
+    {"slug": "qasr-al-sarab-viewpoint", "name_en": "Qasr Al Sarab Viewpoint", "category": "viewpoint",
+     "lat": 22.9300, "lng": 54.3600, "rarity": "rare", 
+     "description_en": "Dune panorama next to the desert resort.", "status": "published"},
+    {"slug": "mirage-hollow", "name_en": "Mirage Hollow", "category": "viewpoint", "size": "large",
+     "lat": 23.0500, "lng": 53.9000, "rarity": "legendary", "requires_4x4": true,
+     "hide_photos_until_visit": true, "cover_image_url": "https://example.com/mirage.jpg",
+     "description_en": "Photos unlock after your first visit.", "qr_code": "MIRAGE-2026", "status": "published"},
+    {"slug": "liwa-fort", "name_en": "Liwa Heritage Fort", "category": "heritage",
+     "lat": 23.1330, "lng": 53.7920, "rarity": "common", 
+     "description_en": "Restored mudbrick fort in the oasis.", "status": "published"},
+    {"slug": "mezairaa-date-farms", "name_en": "Mezaira'a Date Farms", "category": "attraction", "size": "large",
+     "lat": 23.1200, "lng": 53.7700, "rarity": "common", 
+     "description_en": "Palm groves of the Liwa crescent.", "status": "published"},
+    {"slug": "oasis-date-cafe", "name_en": "Oasis Date Cafe", "category": "cafe",
+     "lat": 23.1250, "lng": 53.7800, "rarity": "common", "price_level": 2,
+     "description_en": "Local coffee, dates and luqaimat.", "status": "published",
+     "business": {"trn": "100123456700003", "receipt_names": ["Oasis Date Cafe", "Oasis Date Café LLC"],
+                  "phone": "+971500000001", "whatsapp": "+971500000001",
+                  "discount_tiers": [{"min_xp": 4000, "percent": 5, "title_en": "5% for Level 3+"},
+                                     {"min_xp": 15000, "percent": 10, "title_en": "10% for Level 5+"}]}},
+    {"slug": "sadu-weaving-workshop", "name_en": "Sadu Weaving Workshop", "category": "workshop",
+     "lat": 23.1400, "lng": 53.8000, "rarity": "rare", "price_level": 2,
+     "description_en": "Learn traditional Al Sadu weaving from local artisans.", "status": "published",
+     "business": {"trn": "100987654300003", "receipt_names": ["Sadu Weaving Workshop", "Al Sadu Workshop"],
+                  "phone": "+971500000002",
+                  "discount_tiers": [{"min_xp": 8000, "percent": 10, "title_en": "10% for Level 4+"}]}}
+  ],
+  "routes": [
+    {"title_en": "Oasis Morning Loop", "difficulty": "easy", "estimated_duration_min": 180, "is_official": true,
+     "description_en": "Fort, farms and coffee — an easy start in the oasis.",
+     "stops": ["liwa-fort", "mezairaa-date-farms", "oasis-date-cafe"]},
+    {"title_en": "Big Dunes Day", "difficulty": "hard", "requires_4x4": true, "estimated_duration_min": 420, "is_official": true,
+     "description_en": "The biggest dunes of the Empty Quarter edge.",
+     "stops": ["moreeb-dune", "mirage-hollow", "qasr-al-sarab-viewpoint"]}
+  ],
+  "challenges": [
+    {"code": "first-steps", "title_en": "First Steps", "xp_reward": 500,
+     "description_en": "Visit any 2 places.", "requirements": [{"kind": "visit_places", "count": 2}]},
+    {"code": "dune-hunter", "title_en": "Dune Hunter", "xp_reward": 2000,
+     "description_en": "Visit 2 legendary places.", "requirements": [{"kind": "visit_places", "count": 2, "rarity": "legendary"}]},
+    {"code": "oasis-loop", "title_en": "Oasis Morning Loop", "xp_reward": 1500,
+     "description_en": "Complete all stops of the Oasis Morning Loop route.",
+     "requirements": [{"kind": "visit_places", "count": 3, "route": "Oasis Morning Loop"}]},
+    {"code": "local-supporter", "title_en": "Local Supporter", "xp_reward": 1500,
+     "description_en": "Buy something at 2 different local businesses.",
+     "requirements": [{"kind": "purchase_distinct_businesses", "count": 2}]},
+    {"code": "come-back", "title_en": "Come Back to Liwa", "xp_reward": 3000,
+     "description_en": "Buy at a local business after the festival.",
+     "requirements": [{"kind": "return_purchases", "count": 1}]}
+  ],
+  "rewards": [
+    {"code": "sticker-explorer", "kind": "sticker", "title_en": "Liwa Explorer Sticker", "rarity": "common",
+     "min_xp": 1500, "status": "active"},
+    {"code": "sticker-dune-hunter", "kind": "sticker", "title_en": "Dune Hunter Sticker (numbered)", "rarity": "legendary",
+     "unlock_challenge": "dune-hunter", "total_supply": 100, "is_numbered": true, "status": "active"},
+    {"code": "badge-supporter", "kind": "digital", "title_en": "Local Supporter Badge",
+     "unlock_challenge": "local-supporter", "status": "active"},
+    {"code": "return-coupon-cafe", "kind": "coupon", "title_en": "Return Coupon: free coffee at Oasis Date Cafe",
+     "business": "oasis-date-cafe", "min_xp": 4000, "total_supply": 500,
+     "redeemable_from": "2027-01-04T00:00:00+04:00", "redeemable_until": "2027-05-01T00:00:00+04:00", "status": "active"}
+  ],
+  "users": [
+    {"dev_token": "dev:alice", "display_name": "Alice"},
+    {"dev_token": "dev:moderator", "display_name": "Mona (admin)", "admin": true}
+  ]
+}

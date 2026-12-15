@@ -1,0 +1,37 @@
+id,name,category,lat,lon,confidence,requires_4x4,family
+1,Tal Moreeb,attraction,22.975089,53.785431,high,partial,yes
+2,Qasr Al Sarab,viewpoint,22.9010,54.3384,low,no,yes
+3,Camel Farm Bateen Liwa,activity,22.9317831,53.4357668,medium,no,yes
+4,Emirates National Auto Museum,attraction,24.09889,54.42012,high,no,yes
+5,Liwa Mezairaa,landmark,23.13231,53.79662,high,no,yes
+6,Al Dhafra Fort,heritage,23.7339,53.9807,high,no,yes
+7,Mezairaa Fort,heritage,23.138945,53.780469,high,no,yes
+8,Dhafeer Fort,heritage,23.126760,53.754473,high,no,yes
+9,Qutuf Fort,heritage,23.110808,53.730237,high,no,yes
+10,Muqib Tower,heritage,23.110784,53.690244,high,no,yes
+11,Maria Al Gharbiyah Fort,heritage,23.103799,53.583994,high,no,yes
+12,Attab Al Meel Fort,heritage,23.141263,53.896718,high,no,yes
+13,Al Jabbana Fort,heritage,23.062547,54.071382,high,no,yes
+14,Umm Hosn Fort,heritage,23.007551,53.423909,high,no,no
+15,Al Hayla Tower,heritage,23.109989,53.615367,high,no,no
+16,Khannour Fort,heritage,23.116,53.593,low,no,no
+17,Delma Museum,heritage,24.4822480,52.3045538,medium,no,yes
+18,Al Mirfa Beach,beach,24.1015644,53.4839096,high,no,yes
+19,Al Mughira Beach,beach,24.095706,53.512721,medium,no,yes
+20,Danat Jebel Dhanna Beach,beach,24.1646471,52.6422391,medium,no,yes
+21,Sir Bani Yas Cruise Beach,beach,24.2912945,52.6387193,low,no,yes
+22,Mamsha Al Mugheirah,mangrove,24.0888195,53.5259895,medium,no,yes
+23,Mirfa Walkway,mangrove,24.0976643,53.4878308,medium,no,yes
+24,Mirfa Public Garden,park,24.0904242,53.4789907,medium,no,yes
+25,Arabian Wildlife Park Sir Bani Yas,wildlife,24.333,52.600,medium,no,yes
+26,Sir Bani Yas Ferry Jetty,transport,24.36594,52.59460,low,no,yes
+27,Church and Monastery Sir Bani Yas,heritage,24.3235330,52.6367930,medium,no,yes
+28,LIWA Sign,landmark,23.126355,53.749050,high,no,yes
+29,Liwa Village,activity,22.9726516,53.7679233,medium,no,yes
+30,Al Sila Community Harbour,attraction,24.069700,51.783861,medium,no,yes
+31,Al Sila Wild Beach,beach,24.051700,51.781300,medium,unknown,yes
+32,Al Dhannah Heritage Village,heritage,24.076560,52.654300,medium,no,yes
+33,Al Dhannah Traditional Souq,market,24.077781,52.654867,medium,no,yes
+34,Zayed Al Khair Park,park,23.825900,52.821000,medium,no,yes
+35,Al Dhafra Oasis,park,23.609440,53.718300,medium,no,yes
+36,Al Muhannadi Mosque,heritage,24.481400,52.305500,medium,no,yes

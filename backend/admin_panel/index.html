@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#363d25">
+<!-- Its own home-screen app: "Add to Home Screen" on /panel/ gives a separate LiwaGo Admin icon. -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="LiwaGo Admin">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<meta name="referrer" content="no-referrer">
+<title>LiwaGo — админка</title>
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form id="login-form" class="login-card">
+    <div class="brand">LiwaGo <span>админка</span></div>
+    <label>Токен
+      <input id="token" type="password" autocomplete="off" placeholder="dev:moderator или JWT Supabase" required>
+    </label>
+    <p class="hint">Локально с <code>AUTH_MODE=dev</code> и <code>SEED_DEMO_ADMIN=true</code> подойдёт <code>dev:moderator</code>.
+      С Supabase вставьте access-токен (после входа с вторым фактором).</p>
+    <button type="submit" class="primary">Войти</button>
+    <p id="login-error" class="error" hidden></p>
+  </form>
+</div>
+
+<div id="app" class="app" hidden>
+  <aside class="side" id="side">
+    <div class="brand">LiwaGo <span>админка</span></div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <div id="whoami" class="muted"></div>
+      <button id="logout" class="link">Выйти</button>
+    </div>
+  </aside>
+  <main>
+    <header class="top">
+      <button id="menu" class="menu-btn" type="button" aria-label="Меню" aria-expanded="false" aria-controls="side"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <h1 id="title"></h1>
+      <div id="toolbar" class="toolbar"></div>
+    </header>
+    <section id="view" class="view"></section>
+  </main>
+</div>
+
+<dialog id="modal">
+  <form method="dialog" class="modal-head">
+    <h2 id="modal-title"></h2>
+    <button class="link" value="close" aria-label="Закрыть">✕</button>
+  </form>
+  <div id="modal-body" class="modal-body"></div>
+</dialog>
+<div id="toast" class="toast" hidden></div>
+<div id="scrim" class="scrim" hidden></div>
+<script src="app.js"></script>
+<script src="mobile.js"></script>
+</body>
+</html>
