@@ -9,15 +9,14 @@ Live app: [liwago.aradxb.com](https://liwago.aradxb.com). Open it in a phone bro
 ## How the loop works
 
 ```mermaid
-flowchart LR
-    A[Visit a place] --> B[Check in by GPS]
-    C[Buy from a local business] --> D[Photo of the receipt]
-    B --> E[XP]
-    D --> E
-    E --> F[Level up]
-    F --> G[Bigger partner discount]
-    G --> H[Come back to Liwa]
-    H --> A
+flowchart TD
+    A[Visit a place and check in by GPS] --> X[XP]
+    B[Buy at a local shop and upload the receipt] --> X
+    X --> L[Higher level]
+    L --> D[Bigger discount at partner shops]
+    D --> R[Come back to Liwa]
+    R -.-> A
+    R -.-> B
 ```
 
 ## What works today
